@@ -27,4 +27,5 @@ services:
       - ../../fileb/:/app/data/gallery/fileb
       # - ../files/:/app/data/gallery/files
       - ../dec/:/app/data/gallery/dec
+      - ../media/:/app/data/gallery/media
 
