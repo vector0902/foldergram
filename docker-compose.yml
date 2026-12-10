@@ -22,7 +22,7 @@ services:
       # - ./data/thumbnails:/app/data/thumbnails
       # - ./data/previews:/app/data/previews
 
-      - ./data:/app/data
+      - ../data:/app/data
       #- ../vid/:/app/data/gallery/vid
       - ../../fileb/:/app/data/gallery/fileb
       # - ../files/:/app/data/gallery/files
